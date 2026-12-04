@@ -1,0 +1,41 @@
+{
+  "eure": {
+    "address": "0x0c06ccf38114ddfc35e07427b9424adcca9f44f8",
+    "topics": [
+      "0xddf252ad1be2c89b69c2b068fc378daa952ba7f163c4a11628f55a4df523b3ef",
+      "0x0000000000000000000000000000000000000000000000000000000000000001",
+      "<settlement>"
+    ],
+    "data": "0x0000000000000000000000000000000000000000000000015af1d78b58c40000",
+    "blockNumber": "0x1f6f5d88",
+    "blockTimestamp": "0x6b06b5a8",
+    "transactionHash": "0xaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa01",
+    "logIndex": "0x2"
+  },
+  "usdc": {
+    "address": "0xaf88d065e77c8cc2239327c5edb3a432268e5831",
+    "topics": [
+      "0xddf252ad1be2c89b69c2b068fc378daa952ba7f163c4a11628f55a4df523b3ef",
+      "<settlement>",
+      "0x0000000000000000000000000000000000000000000000000000000000000002"
+    ],
+    "data": "0x000000000000000000000000000000000000000000000000000000001d3b5e30",
+    "blockNumber": "0x1f6f5d17",
+    "blockTimestamp": "0x6b06b588",
+    "transactionHash": "0xaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa02",
+    "logIndex": "0x0"
+  },
+  "weth": {
+    "address": "0x82af49447d8a07e3bd95bd0d56f35241523fbab1",
+    "topics": [
+      "0xddf252ad1be2c89b69c2b068fc378daa952ba7f163c4a11628f55a4df523b3ef",
+      "0x0000000000000000000000000000000000000000000000000000000000000003",
+      "<settlement>"
+    ],
+    "data": "0x0000000000000000000000000000000000000000000000000000000000000000",
+    "blockNumber": "0x1f6f57d3",
+    "blockTimestamp": "0x6b06b414",
+    "transactionHash": "0xaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa03",
+    "logIndex": "0xc"
+  }
+}
